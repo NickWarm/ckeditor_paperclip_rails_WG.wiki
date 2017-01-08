@@ -1,1 +1,1 @@
-Welcome to the ckeditor_paperclip_rails_WG wiki!
+- `master` branch：[ckeditor傳統寫法](https://github.com/NickWarm/ckeditor_paperclip_rails_WG/wiki/ckeditor傳統寫法)
